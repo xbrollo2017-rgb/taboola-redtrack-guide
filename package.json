@@ -1,0 +1,17 @@
+{
+  "name": "taboola-redtrack-guide",
+  "version": "2.0.0",
+  "description": "Guia completo de integração Taboola Ads + Red Track para afiliados",
+  "main": "index.js",
+  "scripts": {
+    "dev": "http-server -p 3000 -o",
+    "build": "echo 'Site pronto para deploy'",
+    "start": "http-server"
+  },
+  "keywords": ["taboola", "redtrack", "afiliação", "marketing", "ads"],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

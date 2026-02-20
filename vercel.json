@@ -1,0 +1,23 @@
+{
+  "name": "taboola-redtrack-guide",
+  "version": 2,
+  "public": true,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build",
+      "config": { "distDir": "." }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "index.html"
+    }
+  ],
+  "env": {},
+  "github": {
+    "enabled": true,
+    "autoAlias": true
+  }
+}
